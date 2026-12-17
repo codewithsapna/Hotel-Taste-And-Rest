@@ -1,0 +1,85 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+body{background:#f2f2f2}
+
+/* HEADER */
+header{
+  background:url("https://images.unsplash.com/photo-1542314831-068cd1dbfeeb");
+  background-size:cover;
+  background-position:center;
+  color:rgb(244, 243, 242);
+  padding:60px 20px;
+  text-align:center;
+}
+header h1{
+  background:rgba(0,0,0,0.6);
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:6px;
+}
+
+/* NAV */
+nav{
+  background:#2c3e50;
+  text-align:center;
+  padding:10px;
+}
+nav button{
+  padding:10px 14px;
+  margin:5px;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+}
+nav button:hover{
+  background:#f39c12;
+  color:white;
+}
+
+/* SECTIONS */
+.section{display:none;padding:25px}
+.section.active{display:block}
+
+/* COMMON */
+.card{
+  background:white;
+  padding:20px;
+  border-radius:8px;
+  max-width:1100px;
+  margin:auto;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+  margin-top:15px;
+}
+img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:8px;
+}
+
+/* BUTTONS */
+.small-btn{
+  padding:8px 12px;
+  margin:5px;
+  border:none;
+  cursor:pointer;
+  background:#3498db;
+  color:white;
+}
+
+/* FOOTER */
+footer{
+  background:#2c3e50;
+  color:white;
+  text-align:center;
+  padding:10px;
+  margin-top:20px;
+}

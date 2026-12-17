@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hotel Taste And Rest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🏨 Hotel Taste And Rest</h1>
+  <p>Welcome To Hotel Taste And Rest</p>
+</header>
+
+<nav>
+  <button onclick="show('home')">Home</button>
+  <button onclick="show('rooms')">Rooms</button>
+  <button onclick="show('food')">Food</button>
+  <button onclick="show('staff')">Staff</button>
+  <button onclick="show('booking')">Booking</button>
+  <button onclick="show('contact')">Contact</button>
+</nav>17055
+
+<section id="home" class="section active">
+  <div class="card">
+    <h2>About Our Hotel</h2>
+    <p>Best service, best rooms, best food.</p>
+  </div>
+</section>
+
+<section id="rooms" class="section">
+  <div class="card">
+    <h2>Rooms</h2>
+    <button class="small-btn" onclick="roomDetail('single')">Single Room</button>
+    <button class="small-btn" onclick="roomDetail('double')">Double Room</button>
+    <button class="small-btn" onclick="roomDetail('deluxe')">Deluxe Room</button>
+    <div id="roomInfo"></div>
+  </div>
+</section>
+
+<section id="food" class="section">
+  <div class="card">
+    <h2>Food categories</h2>
+    <br>
+    <br>
+    <h3>Fast Food</h3>
+    <div class="grid">
+      <img src="https://www.kayak.co.uk/news/wp-content/uploads/sites/5/2022/10/THEME_FOOD_INDIAN_MASALA_DOSA_GettyImages-1024558380-1640x1312.jpg">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+    </div>
+    <div>
+    <div>
+       <h3>Veg</h3>
+       <br>
+       <img src=https://static.vecteezy.com/system/resources/thumbnails/048/815/924/small_2x/traditional-indian-thali-featuring-assorted-curries-rice-bread-and-fresh-vegetables-served-on-a-round-platter-free-photo.jpeg>
+       <button class="small-btn" onclick="foodDetail('veg')">View Items</button>
+    </div>
+    <div>
+    <h3>Drinks</h3>
+    <br>
+    <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87">
+    <button class="small-btn" onclick="foodDetail('drinks')">View Items</button>
+    </div>
+  </div>
+    <div>
+    <h3>Non-Veg</h3>
+    <br>
+    <img src="https://images.unsplash.com/photo-1628294895950-9805252327bc">
+    <button class="small-btn" onclick="foodDetail('nonveg')">View Items</button>
+  </div>
+</div>
+</section>
+<!-- STAFF -->
+<section>
+        <div id="staff" class="section">
+        <div class="card">
+        <h2>Staff</h2>
+        <p>Experienced and friendly staff available 24x7.</p>
+        <p>👨‍💼 Reception</p>
+        <p>👨‍🍳 Chef</p>
+        <p>🧹 Housekeeping</p>
+        <hr>
+        <p>🚑 Medical: 108</p>
+        <p>🔥 Fire: 101</p>
+        <p>📞 Manager: 9999</p>
+        </div>
+</section>
+<!-- BOOKING -->
+<section >
+    <div id="booking" class="section">
+    <div class="card">
+    <h2>Room Booking</h2>
+    <input placeholder="Name"><br><br>
+    <input placeholder="Mobile"><br><br>
+   <select>
+   <option>Single</option>
+   <option>Double</option>
+   <option>Deluxe</option>
+   </select><br><br>
+   <input type="date"><br><br>
+   <button onclick="alert('Booking Successful')">Book Now</button>
+   </div>
+   </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<div id="contact" class="section">
+<div class="card">
+<h2>Contact Us</h2>
+<p>📍 Patna, Bihar</p>
+<p>📞 9876543210</p>
+<p>📧 hotel@gmail.com</p>
+</div>
+</div>
+</section>
+<script src="script.js"></script>
+
+<footer>
+  <p>© 2026 Hotel Taste And Rest</p>
+</footer>
+</body>
+</html>
